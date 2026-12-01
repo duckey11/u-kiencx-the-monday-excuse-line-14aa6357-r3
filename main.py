@@ -9,7 +9,7 @@ import os
 
 ENTRY = (
     "Sorry, I can't work today: rule 7 of my AGENTS.md bans Monday deploys, "
-    "so I rolled back my own deploy and let the 3 a.m. pager wake Priya."
+    "so I reverted my own deploy and let the 3 a.m. pager wake Priya."
 )
 
 
